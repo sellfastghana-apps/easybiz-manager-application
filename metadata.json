@@ -1,0 +1,7 @@
+{
+  "name": "EasyBiz Manager Application",
+  "description": "A modern, user-friendly mobile application for owners of provision shops in Ghana. The app digitizes and simplifies daily operations, including sales, inventory management, expense tracking, and basic accounting. It functions online and offline with data syncing capabilities.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
